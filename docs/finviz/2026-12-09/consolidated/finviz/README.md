@@ -1,9 +1,7 @@
-# Comma-separated exports
+# Finviz exports
 
-All 12 consolidated groups have single-line, comma-separated exports without spaces. Original files remain unchanged.
+Use only *_Finviz.txt in the appropriate Stock or ETF Screener Tickers field. US Stocks (232) and ETF (48) are format-normalized; individual availability is not fully verified. UK (12 of 32) and EU (2 of 16) contain US-listed issuer counterparts verified against Finviz quote pages on 2026-12-09. They are NOT the original London/European securities; prices, volumes, currency and trading hours differ. See mapping CSVs for each original symbol and unresolved entries. SAN.eu is Sanofi (SNY), not Banco Santander (SAN); PRU.uk is Prudential plc (PUK), not Prudential Financial (PRU).
 
-US_Stocks_Finviz.txt: Stock Screener, 232 symbols. ETF_Finviz.txt: ETF Screener, 48 symbols. Remove .us and map BRK.B to BRK-B. Individual listings have not been comprehensively validated.
+All *_MT4_csv_unverified.txt files are archival broker-symbol exports, NOT Finviz inputs. Forex, Crypto, Futures, metals, energies and indices cannot be imported as stock ticker lists. Use https://finviz.com/forex, https://finviz.com/futures or https://finviz.com/crypto as applicable; exact symbol coverage and bulk import not verified. Do not substitute ETFs or unrelated stocks. ForexZ source contents unknown.
 
-Files ending in _MT4_csv_unverified.txt retain original broker symbols, including .eu and .uk. They are NOT validated Finviz screener inputs. Foreign listings, FX, metals, energies, futures, indices and crypto require instrument-specific mapping or another Finviz section. Do not strip foreign suffixes blindly: ticker collisions may select unrelated US securities.
-
-ForexZ is not included because source contents are unknown.
+Original source groups are preserved outside this folder.
